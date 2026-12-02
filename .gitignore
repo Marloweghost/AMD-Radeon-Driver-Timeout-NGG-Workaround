@@ -1,0 +1,16 @@
+# Never publish local diagnostic captures or proprietary binaries.
+*.dmp
+*.dxdmp*
+*.rgd
+*.etl
+*.pml
+*.log
+*.dll
+*.sys
+*.exe
+*.zip
+*.7z
+*.pdb
+*.obj
+Thumbs.db
+Desktop.ini

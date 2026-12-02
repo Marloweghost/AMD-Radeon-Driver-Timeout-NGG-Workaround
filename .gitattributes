@@ -1,0 +1,4 @@
+# Preserve Windows launcher/config line endings in GitHub ZIP downloads.
+*.md text eol=lf
+*.cmd -text
+*.cfg -text
