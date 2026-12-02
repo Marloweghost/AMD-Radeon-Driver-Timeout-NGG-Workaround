@@ -84,3 +84,7 @@ Open an Issue using the **Compatibility report** template. Please report both su
 Investigated and developed by the repository maintainer in collaboration with ChatGPT (OpenAI). The maintainer performed the Windows experiments and gameplay testing; ChatGPT assisted with diagnostic tools, binary and dump analysis, hypothesis development and documentation.
 
 Unofficial community project; not affiliated with or endorsed by AMD, Microsoft, Valve or the game developer.
+
+## License
+
+This project is distributed under the [MIT License](LICENSE).
